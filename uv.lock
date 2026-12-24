@@ -1033,7 +1033,7 @@ wheels = [
 ]
 
 [[package]]
-name = "metropolis-ot-detection-systems"
+name = "metropolis-core"
 version = "0.1.1"
 source = { editable = "." }
 dependencies = [

@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "metropolis-ot-detection-systems"
+name = "metropolis-core"
 version = "0.1.1"
 description = "Testbeds and experiment tooling for OT/ICS network traffic and provenance-based detection"
 readme = "README.md"

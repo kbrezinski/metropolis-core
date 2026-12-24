@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/kbrezinski/ot-detection-systems/blob/main/schemas/link-plan.schema.json",
+  "$id": "https://github.com/kbrezinski/metropolis-core/blob/main/schemas/link-plan.schema.json",
   "title": "OT testbed link plan",
   "description": "Machine-readable cabling between testbed nodes. Interface names are the ones the router and device models configure; switch port roles are logical labels, because literal GNS3 port numbers are only known after cabling.",
   "type": "object",

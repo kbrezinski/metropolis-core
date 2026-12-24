@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/kbrezinski/ot-detection-systems/blob/main/schemas/address-plan.schema.json",
+  "$id": "https://github.com/kbrezinski/metropolis-core/blob/main/schemas/address-plan.schema.json",
   "title": "OT testbed address plan",
   "description": "Reusable structure for documenting addresses within one testbed. CIDRs are assigned by each testbed.",
   "type": "object",

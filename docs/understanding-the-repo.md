@@ -123,7 +123,7 @@ Read this section before the file tour; the rest assumes it.
 ## 4. Tour of the repository, top to bottom
 
 ```
-ot-detection-systems/
+metropolis-core/
 ├── README.md              start here: what it is, how to run it
 ├── docs/                  this guide lives here
 ├── schemas/               the rules for the configuration files

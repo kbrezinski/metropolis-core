@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/kbrezinski/ot-detection-systems/blob/main/schemas/device-inventory.schema.json",
+  "$id": "https://github.com/kbrezinski/metropolis-core/blob/main/schemas/device-inventory.schema.json",
   "title": "OT testbed device inventory",
   "description": "Reusable structure for the Docker device nodes of one testbed: the end devices created from the reusable models in the device library. Routers and switches are inventoried separately in the infrastructure file.",
   "type": "object",
