@@ -1,4 +1,9 @@
-# Metropolis Core
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/metropolis-core-dark.svg">
+    <img src="docs/logo/metropolis-core-light.svg" alt="Metropolis Core" width="640">
+  </picture>
+</h1>
 
 **OT/ICS detection systems and synthetic testbeds**
 
