@@ -238,6 +238,10 @@ def test_subscriptions_read_only_data_source_time_and_outage_quality(bundle, mod
         server.close()
     # A clean close releases the listening port, not merely the thread flag.
     with socket.socket() as listener:
+        if sys.platform != "win32":
+            # Ignore TIME_WAIT from closed connections; a live listener still fails.
+            # Windows needs no option, and there it would hide a live listener.
+            listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         listener.bind(("127.0.0.1", int(server_env["OPCUA_PORT"])))
 
 

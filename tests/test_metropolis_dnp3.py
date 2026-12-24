@@ -14,6 +14,7 @@ from pathlib import Path
 
 import pytest
 from dnp3.master import DefaultSOEHandler, Master, MasterConfig, MasterTcpRunner
+from dnp3.transport_io.channel import ChannelConnectionError
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "testbeds/metropolis/devices/runtime"))
@@ -87,7 +88,7 @@ def test_dnp3_outstation_reports_alarm_changes_over_tcp():
                     assert handler.binary_inputs[0].value is False
                     assert handler.binary_inputs[2].value is False
                     return
-            except OSError:
+            except (OSError, ChannelConnectionError):
                 await asyncio.sleep(0.1)
         pytest.fail("DNP3 outstation did not accept a loopback connection")
 

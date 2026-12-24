@@ -28,4 +28,7 @@ jobs:
         run: uv sync --locked --group dev
 
       - name: Run codespell
-        run: uv run codespell . --skip="./.git,./.venv,./dist,./build,./uv.lock"
+        # Bibliography, generated lockfile, and Mirai build files are not prose we edit.
+        run: >-
+          uv run codespell .
+          --skip="./.git,./.venv,./dist,./build,./uv.lock,./docs/refs.bib,./scripts/security/pnpm-lock.yaml,./scripts/attacks/mirai/Dockerfile.*"

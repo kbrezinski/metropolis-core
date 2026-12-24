@@ -33,7 +33,7 @@ cache-dir = ".tmp/ruff"
 [tool.codespell]
 # "ot" is the operational-technology domain term; "checkin" is the control-frame
 # verb used by the synthetic Mirai and Merlin attack-lab models.
-ignore-words-list = "ot,checkin"
+ignore-words-list = "ot,checkin,unparseable"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/metropolis"]
